@@ -1,4 +1,5 @@
 ### Sorghum Genomics datasets
+/mnt/nrdstor/jyanglab/shared/sorghum/
 
 ### Sorghum RNA-seq datasets
 1. This is an N-treatment experiment using the SAP panel. We have grown this population in the greenhouse in 2023. Leaf and root tissues were
